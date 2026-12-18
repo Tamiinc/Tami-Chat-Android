@@ -1,0 +1,6 @@
+{
+  "name": "Tami Chat",
+  "description": "Ứng dụng Tami Chat toàn màn hình, siêu nhẹ, bảo mật chống quay màn hình, chụp ảnh màn hình và che đen khi thoát đa nhiệm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

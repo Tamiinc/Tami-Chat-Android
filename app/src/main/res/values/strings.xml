@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Tami Chat</string>
+    <string name="build_version_label">Phiên bản 27.0</string>
+    <string name="privacy_shield_title">Tami Chat</string>
+    <string name="privacy_shield_subtitle">Nội dung được bảo vệ</string>
+    <string name="error_no_connection_title">Không có kết nối mạng</string>
+    <string name="error_no_connection_message">Vui lòng kiểm tra Wi-Fi hoặc dữ liệu di động để tiếp tục trò chuyện trên Tami Chat.</string>
+    <string name="error_load_failed_title">Không thể tải Tami Chat</string>
+    <string name="error_load_failed_message">Đã xảy ra lỗi kết nối khi mở máy chủ. Vui lòng thử lại.</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_reload">Tải lại</string>
+    <string name="cd_app_logo">Logo Tami Chat</string>
+    <string name="cd_offline_icon">Không có kết nối internet</string>
+    <string name="cd_secure_badge">Bảo vệ chống quay và chụp màn hình</string>
+
+    <!-- Permissions & Background Location -->
+    <string name="location_service_channel_name">Định vị nền Tami Chat</string>
+    <string name="location_service_channel_desc">Duy trì cập nhật vị trí nền ổn định khi bật định vị.</string>
+    <string name="location_service_notif_title">Tami Chat đang cập nhật vị trí nền</string>
+    <string name="location_service_notif_text">Chế độ định vị nền đang hoạt động.</string>
+    <string name="permission_banner_title">Cấp quyền để trải nghiệm đầy đủ</string>
+    <string name="permission_banner_desc">Tami Chat cần quyền Thông báo, Định vị, Camera và Micro để trò chuyện, gọi và gửi đa phương tiện mượt mà.</string>
+    <string name="permission_grant_action">Cấp quyền ngay</string>
+    <string name="permission_open_settings">Mở cài đặt</string>
+    <string name="bg_location_dialog_title">Bật định vị nền (Luôn cho phép)</string>
+    <string name="bg_location_dialog_message">Bạn đã bật định vị. Để Tami Chat tiếp tục định vị ổn định ngay cả khi chạy nền, hãy chọn \"%1$s\" trong phần quyền Vị trí.</string>
+    <string name="bg_location_dialog_default_label">Luôn cho phép</string>
+    <string name="bg_location_confirm">Bật định vị nền</string>
+    <string name="bg_location_later">Để sau</string>
+
+    <!-- App Update Notification -->
+    <string name="update_channel_name">Cập nhật phiên bản Tami Chat</string>
+    <string name="update_channel_desc">Thông báo khi Tami Chat có phiên bản và tính năng mới.</string>
+    <string name="update_dialog_title">Tami Chat đã có phiên bản mới</string>
+    <string name="update_version_badge">Phiên bản %1$s</string>
+    <string name="update_features_header">Những tính năng mới:</string>
+    <string name="update_action_now">Cập nhật ngay</string>
+    <string name="update_action_later">Để sau</string>
+
+    <!-- Remote Lost Device Lockdown (T2727) -->
+    <string name="lost_device_unavailable_message">Ứng dụng này hiện tại không khả dụng. Mã lỗi: T2727</string>
+    <string name="cd_lost_device_exclamation">Cảnh báo</string>
+</resources>
